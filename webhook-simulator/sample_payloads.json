@@ -1,0 +1,14 @@
+{
+  "valid_payment": {
+    "event_id": "evt_99102",
+    "event_type": "payment.succeeded",
+    "amount": 149.99,
+    "currency": "EUR",
+    "merchant_id": "merch_441"
+  },
+  "invalid_missing_currency": {
+    "event_id": "evt_99103",
+    "event_type": "payment.failed",
+    "amount": 75.00
+  }
+}
